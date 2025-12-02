@@ -1,0 +1,15 @@
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\bin\Debug\net8.0\E Commerce.Services Abstraction.deps.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\bin\Debug\net8.0\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\bin\Debug\net8.0\E Commerce.Services Abstraction.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\bin\Debug\net8.0\E Commerce.Shared.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\bin\Debug\net8.0\E Commerce.Shared.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.csproj.AssemblyReference.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.AssemblyInfoInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.AssemblyInfo.cs
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.csproj.CoreCompileInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commer.38E9A9A7.Up2Date
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\refint\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\ref\E Commerce.Services Abstraction.dll

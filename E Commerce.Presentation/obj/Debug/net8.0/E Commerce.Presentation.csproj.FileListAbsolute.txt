@@ -1,0 +1,17 @@
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Presentation.deps.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Presentation.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Presentation.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Shared.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Services Abstraction.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\bin\Debug\net8.0\E Commerce.Shared.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.csproj.AssemblyReference.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.AssemblyInfoInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.AssemblyInfo.cs
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.csproj.CoreCompileInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commer.FDAF4101.Up2Date
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\refint\E Commerce.Presentation.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\ref\E Commerce.Presentation.dll

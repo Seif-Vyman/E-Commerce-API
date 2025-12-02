@@ -1,0 +1,26 @@
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E CommerceLyaer.Presistence.deps.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E CommerceLyaer.Presistence.runtimeconfig.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E CommerceLyaer.Presistence.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E CommerceLyaer.Presistence.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Domain.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Services.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Shared.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Services.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Domain.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Services Abstraction.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\E Commerce.Shared.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.csproj.AssemblyReference.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.GeneratedMSBuildEditorConfig.editorconfig
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.AssemblyInfoInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.AssemblyInfo.cs
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.csproj.CoreCompileInputs.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E Commer.195B6683.Up2Date
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\refint\E CommerceLyaer.Presistence.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.pdb
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.genruntimeconfig.cache
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\ref\E CommerceLyaer.Presistence.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\brands.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\products.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\types.json

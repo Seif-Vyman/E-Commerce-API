@@ -1,0 +1,289 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services\\E Commerce.Services.csproj": {}
+  },
+  "projects": {
+    "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\E Commerce.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\E Commerce.Domain.csproj",
+        "projectName": "E Commerce.Domain",
+        "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\E Commerce.Domain.csproj",
+        "packagesPath": "C:\\Users\\seife\\.nuget\\packages\\",
+        "outputPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seife\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\E Commerce.Services Abstraction.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\E Commerce.Services Abstraction.csproj",
+        "projectName": "E Commerce.Services Abstraction",
+        "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\E Commerce.Services Abstraction.csproj",
+        "packagesPath": "C:\\Users\\seife\\.nuget\\packages\\",
+        "outputPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seife\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\E Commerce.Shared.csproj": {
+                "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\E Commerce.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services\\E Commerce.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services\\E Commerce.Services.csproj",
+        "projectName": "E Commerce.Services",
+        "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services\\E Commerce.Services.csproj",
+        "packagesPath": "C:\\Users\\seife\\.nuget\\packages\\",
+        "outputPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seife\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\E Commerce.Domain.csproj": {
+                "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Domain\\E Commerce.Domain.csproj"
+              },
+              "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\E Commerce.Services Abstraction.csproj": {
+                "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Services Abstraction\\E Commerce.Services Abstraction.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[14.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\E Commerce.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\E Commerce.Shared.csproj",
+        "projectName": "E Commerce.Shared",
+        "projectPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\E Commerce.Shared.csproj",
+        "packagesPath": "C:\\Users\\seife\\.nuget\\packages\\",
+        "outputPath": "F:\\route_course\\C#\\6- API\\Aliaa\\E-CommerceSolution\\E Commerce.Shared\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seife\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

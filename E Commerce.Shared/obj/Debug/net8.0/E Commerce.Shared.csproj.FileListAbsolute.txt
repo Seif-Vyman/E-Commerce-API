@@ -9,3 +9,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Shared\obj\Debug\n
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Shared\obj\Debug\net8.0\refint\E Commerce.Shared.dll
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Shared\obj\Debug\net8.0\E Commerce.Shared.pdb
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Shared\obj\Debug\net8.0\ref\E Commerce.Shared.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Shared\obj\Debug\net8.0\E Commerce.Shared.sourcelink.json

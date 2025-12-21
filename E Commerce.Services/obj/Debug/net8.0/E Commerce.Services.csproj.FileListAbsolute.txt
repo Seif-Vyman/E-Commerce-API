@@ -17,3 +17,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services\obj\Debug
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services\obj\Debug\net8.0\refint\E Commerce.Services.dll
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services\obj\Debug\net8.0\E Commerce.Services.pdb
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services\obj\Debug\net8.0\ref\E Commerce.Services.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services\obj\Debug\net8.0\E Commerce.Services.sourcelink.json

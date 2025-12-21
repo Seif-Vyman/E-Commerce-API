@@ -24,3 +24,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\o
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\brands.json
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\products.json
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\bin\Debug\net8.0\Data\DataSeed\JSONFiles\types.json
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E CommerceLyaer.Presistence\obj\Debug\net8.0\E CommerceLyaer.Presistence.sourcelink.json

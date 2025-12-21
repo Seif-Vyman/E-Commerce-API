@@ -15,3 +15,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\D
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\refint\E Commerce.Presentation.dll
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.pdb
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\ref\E Commerce.Presentation.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Presentation\obj\Debug\net8.0\E Commerce.Presentation.sourcelink.json

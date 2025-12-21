@@ -13,3 +13,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstracti
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\refint\E Commerce.Services Abstraction.dll
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.pdb
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\ref\E Commerce.Services Abstraction.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Services Abstraction\obj\Debug\net8.0\E Commerce.Services Abstraction.sourcelink.json

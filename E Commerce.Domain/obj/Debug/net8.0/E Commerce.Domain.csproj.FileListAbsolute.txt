@@ -9,3 +9,4 @@ F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Domain\obj\Debug\n
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Domain\obj\Debug\net8.0\refint\E Commerce.Domain.dll
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Domain\obj\Debug\net8.0\E Commerce.Domain.pdb
 F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Domain\obj\Debug\net8.0\ref\E Commerce.Domain.dll
+F:\route_course\C#\6- API\Aliaa\E-CommerceSolution\E Commerce.Domain\obj\Debug\net8.0\E Commerce.Domain.sourcelink.json
